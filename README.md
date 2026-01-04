@@ -43,7 +43,11 @@ npm install
 
 2. Copy the environment template:
 ```bash
+# Linux/Mac/Git Bash:
 cp .env.example .env
+
+# Windows PowerShell:
+Copy-Item .env.example .env
 ```
 
 3. Add your API keys to `.env`:

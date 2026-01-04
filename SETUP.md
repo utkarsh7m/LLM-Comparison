@@ -28,7 +28,11 @@ You need at least one API key. **Gemini is recommended** (free tier).
 ### Step 3: Configure
 
 ```bash
+# Linux/Mac/Git Bash:
 cp .env.example .env
+
+# Windows PowerShell:
+Copy-Item .env.example .env
 ```
 
 Edit `.env` and add your key(s):
